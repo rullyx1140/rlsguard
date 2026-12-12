@@ -1,0 +1,52 @@
+{
+  "name": "rlsguard",
+  "displayName": "RLSGuard \u2014 Supabase RLS Scanner",
+  "description": "Catch missing/permissive Row Level Security in Supabase SQL as you type. Local only, no keys, no network.",
+  "version": "1.0.0",
+  "publisher": "rlsguard",
+  "license": "UNLICENSED",
+  "homepage": "https://rlsguard.pages.dev",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rullyx1140/rlsguard"
+  },
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Linters",
+    "Security"
+  ],
+  "keywords": [
+    "supabase",
+    "rls",
+    "postgres",
+    "security",
+    "lovable",
+    "bolt",
+    "vibe-coding"
+  ],
+  "activationEvents": [
+    "onLanguage:sql",
+    "onCommand:rlsguard.scanFile"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "rlsguard.scanFile",
+        "title": "RLSGuard: Scan Current SQL File"
+      }
+    ],
+    "configuration": {
+      "title": "RLSGuard",
+      "properties": {
+        "rlsguard.scanOnSave": {
+          "type": "boolean",
+          "default": true,
+          "description": "Scan .sql files on save and show diagnostics."
+        }
+      }
+    }
+  }
+}

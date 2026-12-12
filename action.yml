@@ -1,0 +1,42 @@
+name: "RLSGuard Supabase RLS Scan"
+description: "Static Row Level Security scan for Supabase / vibe-coded apps. Local only: no network, no keys, no live probing."
+author: "RLSGuard"
+branding:
+  icon: "shield"
+  color: "green"
+inputs:
+  paths:
+    description: "Space-separated files or directories to scan (directories are scanned recursively for .sql/.env files)"
+    required: false
+    default: "supabase/migrations"
+  fail-on:
+    description: "Fail the job when a finding at/above this severity exists: critical|high|medium|low|info|never"
+    required: false
+    default: "high"
+  format:
+    description: "Console report format: text|json|markdown"
+    required: false
+    default: "text"
+outputs:
+  score:
+    description: "Security score 0-100"
+    value: ${{ steps.scan.outputs.score }}
+  grade:
+    description: "Letter grade A-F"
+    value: ${{ steps.scan.outputs.grade }}
+  findings-count:
+    description: "Total findings"
+    value: ${{ steps.scan.outputs.findings-count }}
+runs:
+  using: "composite"
+  steps:
+    - uses: actions/setup-node@v4
+      with:
+        node-version: "20"
+    - id: scan
+      shell: bash
+      env:
+        RLSGUARD_PATHS: ${{ inputs.paths }}
+        RLSGUARD_FAIL_ON: ${{ inputs.fail-on }}
+        RLSGUARD_FORMAT: ${{ inputs.format }}
+      run: node "${{ github.action_path }}/github-action/run.js"

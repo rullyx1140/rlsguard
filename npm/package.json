@@ -1,0 +1,44 @@
+{
+  "name": "rlsguard-scanner",
+  "version": "1.0.0",
+  "description": "Static Supabase RLS / vibe-coded app security scanner. Scans SQL and config files you own, locally \u2014 no network, no upload.",
+  "homepage": "https://rlsguard.pages.dev",
+  "bugs": {
+    "url": "https://rlsguard.pages.dev"
+  },
+  "license": "UNLICENSED",
+  "author": "RLSGuard",
+  "keywords": [
+    "supabase",
+    "rls",
+    "row-level-security",
+    "security",
+    "scanner",
+    "postgres",
+    "vibe-coding",
+    "lovable",
+    "bolt",
+    "audit"
+  ],
+  "main": "index.js",
+  "bin": {
+    "rlsguard": "bin/rlsguard-scanner.js",
+    "rlsguard-scanner": "bin/rlsguard-scanner.js"
+  },
+  "files": [
+    "index.js",
+    "bin/",
+    "lib/",
+    "examples/",
+    "README.md"
+  ],
+  "scripts": {
+    "scan:example": "node bin/rlsguard-scanner.js scan examples/vulnerable.sql examples/vulnerable-frontend.env",
+    "scan:secure": "node bin/rlsguard-scanner.js scan examples/secure.sql",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {}
+}

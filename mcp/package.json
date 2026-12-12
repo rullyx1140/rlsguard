@@ -1,0 +1,21 @@
+{
+  "name": "rlsguard-mcp",
+  "version": "1.0.0",
+  "description": "MCP server: static Supabase RLS scanner (paste-only, no credentials, no network)",
+  "main": "server.js",
+  "bin": {
+    "rlsguard-mcp": "server.js"
+  },
+  "license": "UNLICENSED",
+  "homepage": "https://rlsguard.pages.dev",
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "supabase",
+    "rls",
+    "security",
+    "vibe-coding"
+  ]
+}

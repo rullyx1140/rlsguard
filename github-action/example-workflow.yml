@@ -1,0 +1,11 @@
+name: RLS scan
+on: [push, pull_request]
+jobs:
+  rlsguard:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: rullyx1140/rlsguard@v1
+        with:
+          paths: supabase/migrations
+          fail-on: high
