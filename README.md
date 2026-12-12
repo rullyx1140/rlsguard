@@ -71,3 +71,10 @@ node tests/test_scanner_js.js                              # browser-scanner par
 90 days: $0–750 total is realistic; first sale plausibly in 30–90 days if the
 scanner gets distribution (SEO, directories, Product Hunt, GitHub). 12 months:
 $1–5k/mo only if the scanner ranks / gets shared. No revenue is promised.
+
+## MCP server
+
+[![rullyx1140/rlsguard MCP server](https://glama.ai/mcp/servers/@rullyx1140/rlsguard/badges/score.svg)](https://glama.ai/mcp/servers/@rullyx1140/rlsguard)
+
+RLSGuard is also an MCP server (see [`mcp/`](mcp/)): a static Supabase Row Level Security scanner for pasted SQL and RLS policy code, with `scan_sql` and `scan_many` tools. No credentials, no database connection, and no network calls. Run it from a clone with `node mcp/server.js`, or see the [Glama listing](https://glama.ai/mcp/servers/@rullyx1140/rlsguard) and [rlsguard.pages.dev](https://rlsguard.pages.dev).
+
