@@ -1,8 +1,6 @@
 # RLSGuard — Supabase / vibe-app security audit business
 
-**Status: built locally, NOT published.** No deploy, signup, payment, or
-outreach has happened. Launch requires the owner's explicit yes
-(see `docs/LAUNCH_CHECKLIST.md`).
+**Status: published.** The scanner is available on npm as [`rlsguard-scanner`](https://www.npmjs.com/package/rlsguard-scanner) (`npx rlsguard-scanner scan <file>`), and the MCP server is listed on [Glama](https://glama.ai/mcp/servers/@rullyx1140/rlsguard). See also [rlsguard.pages.dev](https://rlsguard.pages.dev).
 
 Productized offer, based on Dec 2026 market research: fixing vibe-coded app
 security (16,326 readable Supabase databases found by UpGuard; competitors
