@@ -76,3 +76,5 @@ $1–5k/mo only if the scanner ranks / gets shared. No revenue is promised.
 
 RLSGuard is also an MCP server (see [`mcp/`](mcp/)): a static Supabase Row Level Security scanner for pasted SQL and RLS policy code, with `scan_sql` and `scan_many` tools. No credentials, no database connection, and no network calls. Run it from a clone with `node mcp/server.js`, or see the [Glama listing](https://glama.ai/mcp/servers/@rullyx1140/rlsguard) and [rlsguard.pages.dev](https://rlsguard.pages.dev).
 
+
+[![RLSGuard — Supabase RLS Scanner — listed on Serverdex](https://serverdex.io/brand/badge.svg)](https://serverdex.io/server/io-github-rullyx1140-rlsguard?utm_source=badge)
